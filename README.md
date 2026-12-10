@@ -8,9 +8,9 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-itsshivamraj.vercel.app-e6cf45?style=flat-square&labelColor=121211)](https://itsshivamraj.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivam%20Raj-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=121211)](https://www.linkedin.com/in/shivam-raj-07a29128a/)
-[![Email](https://img.shields.io/badge/Email-shivamraj782002%40gmail.com-ecece6?style=flat-square&logo=gmail&logoColor=white&labelColor=121211)](mailto:shivamraj782002@gmail.com)
+[![Email](https://img.shields.io/badge/Email-shivamraj782000%40gmail.com-ecece6?style=flat-square&logo=gmail&logoColor=white&labelColor=121211)](mailto:shivamraj782000@gmail.com)
 
-Open to AI Software Developer roles · India (IST), working remotely with US teams
+Open to AI Software Developer roles · Based in India, working remotely with teams across the globe
 
 </div>
 
@@ -75,6 +75,6 @@ I build AI systems that keep working after the demo.
 
 <div align="center">
 
-Hiring for an AI role? [Email me](mailto:shivamraj782002@gmail.com) or see the work at **[itsshivamraj.vercel.app](https://itsshivamraj.vercel.app)**.
+Hiring for an AI role? [Email me](mailto:shivamraj782000@gmail.com) or see the work at **[itsshivamraj.vercel.app](https://itsshivamraj.vercel.app)**.
 
 </div>
